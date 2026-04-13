@@ -10,7 +10,7 @@ python = "^3.12"
 parsimonious = "^0.10.0"
 
 [tool.poetry.group.dev.dependencies]
-pytest = "^7.4.3"
+pytest = "^9.0.3"
 
 [build-system]
 requires = ["poetry-core"]
